@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+checkpoints/
+checkpoints_v2/
+checkpoints_v3/
+checkpoints_v4/
